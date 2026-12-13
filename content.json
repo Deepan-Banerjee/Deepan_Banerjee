@@ -1,14 +1,14 @@
 {
   "site": {
     "name": "Deepan",
-    "role": "Musician · Composer · Performer",
+    "role": "* Session vocalist * Song-Writer *",
     "tagline": "Every song has a story",
     "taglineKicker": "Give yours a voice",
-    "intro": "Placeholder intro. One or two lines about the sound, the shows and the kind of stories Deepan puts into music. Edit this in the admin page.",
+    "intro": "Hey there! My name’s Deepan Banerjee—a singer-songwriter and session vocalist trained in Western music. I sing across genres and offer mixing and mastering services as well. Let’s make some music together!",
     "heroImage": "assets/placeholders/spiderman-pointing.webp",
     "heroImageAlt": "Placeholder photo. Replace with a portrait of Deepan.",
-    "ctaPrimary": "Hear the catalogue",
-    "ctaSecondary": "Book Deepan",
+    "ctaPrimary": "♫ Hear the catalogue ♫",
+    "ctaSecondary": "Book A Session!!!",
     "billboards": [
       "संगीत",
       "LIVE",
@@ -237,24 +237,25 @@
       "text": "Placeholder: tell people what to send. For example the date, the venue, the kind of event and the story behind it.",
       "image": "assets/placeholders/epic-handshake.webp",
       "imageAlt": "Placeholder meme: epic handshake",
-      "email": "hello@example.com",
+      "email": "Deepan.animations@gmail.com",
       "phone": "",
-      "whatsapp": "",
+      "whatsapp": "9820993314",
       "formEndpoint": "",
       "socials": [
         {
           "label": "Instagram",
-          "url": "https://instagram.com/"
+          "url": "https://www.instagram.com/d.banerjee_/"
         },
         {
           "label": "YouTube",
-          "url": "https://youtube.com/"
+          "url": "https://www.youtube.com/@deepanstudios"
         },
         {
           "label": "Spotify",
-          "url": "https://open.spotify.com/"
+          "url": "https://open.spotify.com/artist/4Wzs3Z0HexVJyPU6gvfPwu?si=ITuuE2pEQWWNl1O5cA0f_w"
         }
-      ]
+      ],
+      "imageFocus": "52% 43%"
     }
   ],
   "seo": {
@@ -267,5 +268,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mwjii8jc-c2es"
+  "publishId": "mxme3elx-vgkt"
 }
