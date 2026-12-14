@@ -74,68 +74,108 @@
       "intro": "Placeholder photos. Upload real photos and arrange them in the admin page.",
       "items": [
         {
-          "src": "assets/placeholders/absolute-cinema.webp",
-          "alt": "Placeholder meme: Absolute Cinema",
-          "caption": "Placeholder: the final chord",
+          "src": "assets/uploads/snapshot-mxn5hl7b.webp",
+          "ar": 1.778,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 1.291
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/spiderman-triple.webp",
-          "alt": "Placeholder meme: three Spider-Men pointing",
-          "caption": "Placeholder: band photo",
+          "src": "assets/uploads/videoframe-37547-mxn5qcvv.webp",
+          "ar": 1.778,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 1.089
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/expanding-brain.webp",
-          "alt": "Placeholder meme: expanding brain",
-          "caption": "Placeholder: songwriting night",
+          "src": "assets/uploads/picsart-26-03-30-02-05-46-681-mxn5bhny.webp",
+          "ar": 0.75,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "top",
-          "ar": 0.713
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/distracted-boyfriend.webp",
-          "alt": "Placeholder meme: distracted boyfriend",
-          "caption": "Placeholder: crowd shot",
+          "src": "assets/uploads/picsart-26-03-30-01-58-28-552-mxn5bhva.webp",
+          "ar": 0.75,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 1.5
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/drake.webp",
-          "alt": "Placeholder meme: Drake approves",
-          "caption": "Placeholder: soundcheck",
+          "src": "assets/uploads/picsart-26-03-30-01-52-43-107-mxn5bi2e.webp",
+          "ar": 0.75,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 1
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/this-is-fine.webp",
-          "alt": "Placeholder meme: this is fine",
-          "caption": "Placeholder: the pyro cue",
+          "src": "assets/uploads/picsart-26-04-22-01-24-30-088-mxn5bi7d.webp",
+          "ar": 0.69,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 2.057
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/surprised-pikachu.webp",
-          "alt": "Placeholder meme: surprised Pikachu",
-          "caption": "Placeholder: encore reaction",
+          "src": "assets/uploads/img-0940-mxn5bigh.webp",
+          "ar": 0.561,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "center",
-          "ar": 1
+          "focus": "center"
         },
         {
-          "src": "assets/placeholders/panik-kalm.webp",
-          "alt": "Placeholder meme: panik, kalm, panik",
-          "caption": "Placeholder: backstage",
+          "src": "assets/uploads/img-0376-mxn5bip8.webp",
+          "ar": 1.782,
+          "alt": "",
+          "caption": "",
           "size": "normal",
-          "focus": "top",
-          "ar": 0.726
+          "focus": "center"
+        },
+        {
+          "src": "assets/uploads/img-0354-mxn5bixr.webp",
+          "ar": 0.561,
+          "alt": "",
+          "caption": "",
+          "size": "normal",
+          "focus": "center"
+        },
+        {
+          "src": "assets/uploads/picsart-26-04-22-01-17-50-576-mxn5csww.webp",
+          "ar": 0.563,
+          "alt": "",
+          "caption": "",
+          "size": "normal",
+          "focus": "center"
+        },
+        {
+          "src": "assets/uploads/picsart-26-04-22-01-15-01-902-mxn5ct10.webp",
+          "ar": 0.563,
+          "alt": "",
+          "caption": "",
+          "size": "normal",
+          "focus": "center"
+        },
+        {
+          "src": "assets/uploads/picsart-26-03-30-02-27-12-254-mxn5ct7g.webp",
+          "ar": 0.75,
+          "alt": "",
+          "caption": "",
+          "size": "normal",
+          "focus": "center"
+        },
+        {
+          "src": "assets/uploads/picsart-26-03-30-02-27-12-254-mxn5da7i.webp",
+          "ar": 0.75,
+          "alt": "",
+          "caption": "",
+          "size": "normal",
+          "focus": "center"
         }
       ]
     },
@@ -254,5 +294,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxn47gdt-mhbr"
+  "publishId": "mxn6brya-q7un"
 }
