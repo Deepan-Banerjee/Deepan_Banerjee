@@ -71,7 +71,7 @@
       "nav": "See",
       "eyebrow": "On stage & off",
       "title": "Frames from the road",
-      "intro": "Placeholder photos. Upload real photos and arrange them in the admin page.",
+      "intro": "Some moments sound better with a picture...",
       "items": [
         {
           "src": "assets/uploads/snapshot-mxn5hl7b.webp",
@@ -294,5 +294,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxn6brya-q7un"
+  "publishId": "mxnmhsxn-pni9"
 }
