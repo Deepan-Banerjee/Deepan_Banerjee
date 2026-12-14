@@ -24,38 +24,23 @@
       "visible": true,
       "nav": "Watch",
       "eyebrow": "Music videos & live sets",
-      "title": "Watch the stories",
-      "intro": "Placeholder videos. Paste real YouTube links in the admin page.",
+      "title": "♫ Hear it for yourself ♪",
+      "intro": "From reimagined favourites to my own songs—here’s a taste of what I do.",
       "items": [
         {
-          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-          "title": "Never Gonna Give You Up",
-          "note": "Placeholder: featured music video"
+          "url": "https://youtu.be/84IcKbWuycg",
+          "title": "AIZO HINDI COVER",
+          "note": "Featured music video!!"
         },
         {
-          "url": "https://www.youtube.com/watch?v=y6120QOlsfU",
-          "title": "Sandstorm",
-          "note": "Placeholder: live set"
+          "url": "https://youtu.be/npjmuYXn__o",
+          "title": "ARABIAN NIGHTS ORCHESTRAL COVER",
+          "note": "Featured experimental cover*"
         },
         {
-          "url": "https://www.youtube.com/watch?v=L_jWHffIx5E",
-          "title": "All Star",
-          "note": "Placeholder: cover"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=J---aiyznGQ",
-          "title": "Keyboard Cat",
-          "note": "Placeholder: studio session"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=j9V78UbdzWI",
-          "title": "Coffin Dance",
-          "note": "Placeholder: collaboration"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=2Z4m4lnjxkY",
-          "title": "Trololo",
-          "note": "Placeholder: behind the scenes"
+          "url": "https://youtu.be/TT4_EUbEA7w",
+          "title": "KHONA NAHI",
+          "note": "Enjoy my Original music!!"
         }
       ]
     },
@@ -65,17 +50,17 @@
       "visible": true,
       "nav": "Listen",
       "eyebrow": "On Spotify",
-      "title": "Press play",
-      "intro": "Placeholder tracks. Paste Spotify track, album, playlist or artist links in the admin page.",
+      "title": "MY ORIGINALS !!",
+      "intro": "\tMy own songs, my own stories. ",
       "items": [
         {
-          "url": "https://open.spotify.com/track/4PTG3Z6ehGkBFwjybzWkR8"
+          "url": "https://open.spotify.com/track/52ie8GVKoZMLyic7cdidyE?si=35f91cb1c0094b15"
         },
         {
-          "url": "https://open.spotify.com/track/6Sy9BUbgFse0n0LPA5lwy5"
+          "url": "https://open.spotify.com/track/0tOb7PuOKFozCQMY2MmFdD?si=65dc9512abdc4d36"
         },
         {
-          "url": "https://open.spotify.com/track/3cfOd4CMv2snFaKAnMdnvK"
+          "url": "https://open.spotify.com/artist/4Wzs3Z0HexVJyPU6gvfPwu?si=aRJZLaySQo6ZeSkmNcUW-g"
         }
       ]
     },
@@ -269,5 +254,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxn2wb1s-tjqc"
+  "publishId": "mxn47gdt-mhbr"
 }
