@@ -5,8 +5,8 @@
     "tagline": "Every song has a story",
     "taglineKicker": "Give yours a voice",
     "intro": "Hey there! My name’s Deepan Banerjee—a singer-songwriter and session vocalist trained in Western music. I sing across genres and offer mixing and mastering services as well. Let’s make some music together!",
-    "heroImage": "assets/placeholders/spiderman-pointing.webp",
-    "heroImageAlt": "Placeholder photo. Replace with a portrait of Deepan.",
+    "heroImage": "assets/uploads/06b181d7-0d48-458c-b490-4acb85c7f167-mxn2vttr.webp",
+    "heroImageAlt": "Placeholdedfghjuygfvbhgbnjuygvbhytgbn",
     "ctaPrimary": "♫ Hear the catalogue ♫",
     "ctaSecondary": "Book A Session!!!",
     "billboards": [
@@ -14,7 +14,8 @@
       "LIVE",
       "कहानी",
       "ENCORE"
-    ]
+    ],
+    "heroFocus": "32% 32%"
   },
   "sections": [
     {
@@ -268,5 +269,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxme3elx-vgkt"
+  "publishId": "mxn2wb1s-tjqc"
 }
