@@ -208,30 +208,25 @@
       "id": "hire",
       "type": "services",
       "visible": true,
-      "nav": "Hire",
-      "eyebrow": "Book the sound",
-      "title": "What Deepan can do for your stage",
-      "intro": "Placeholder services. Edit, add or remove them in the admin page.",
+      "nav": "Services",
+      "eyebrow": "Work with me",
+      "title": "Let’s work on your next song",
+      "intro": "Here’s how I can help with the music you’re working on.",
       "items": [
         {
           "icon": "mic",
-          "title": "Live performances",
-          "text": "Placeholder: concerts, festivals, private events and weddings."
-        },
-        {
-          "icon": "keys",
-          "title": "Composing & scoring",
-          "text": "Placeholder: original music for film, ads, games and brands."
+          "title": "Session vocals",
+          "text": "Need a voice for your track? I can record vocals in English and Hindi, finding the tone, expression and delivery that suit your song."
         },
         {
           "icon": "headphones",
-          "title": "Session work",
-          "text": "Placeholder: vocals or instruments for your record."
+          "title": "Mixing & mastering",
+          "text": "Bring your recordings together with a balanced mix and a finished master. Share your tracks and a few references, and let’s work towards the sound you have in mind."
         },
         {
-          "icon": "guitar",
-          "title": "Your story, your song",
-          "text": "Placeholder: a custom song written around your story."
+          "icon": "keys",
+          "title": "Songwriting",
+          "text": "A little stuck on the words or melody? I can help with lyrics, vocal melodies, or developing an idea into a song. Bring what you have—we can take it from there."
         }
       ]
     },
@@ -294,5 +289,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxnmhsxn-pni9"
+  "publishId": "mxoq162q-i8p5"
 }
