@@ -242,7 +242,7 @@
       "nav": "Book",
       "eyebrow": "Encore",
       "title": "Let's write your story",
-      "text": "Placeholder: tell people what to send. For example the date, the venue, the kind of event and the story behind it.",
+      "text": "Got a song in mind? Tell me a little about your project, what you’d like help with, and when you’d like it ready. Share a demo, a reference track, or just an idea—let’s take it from there.",
       "image": "assets/placeholders/epic-handshake.webp",
       "imageAlt": "Placeholder meme: epic handshake",
       "email": "Deepan.animations@gmail.com",
@@ -276,5 +276,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxov8ux0-t2np"
+  "publishId": "mxp3jmy2-o8r6"
 }
