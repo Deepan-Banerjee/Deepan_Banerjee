@@ -284,6 +284,9 @@ function contact(s, n) {
   const tel = String(s.phone || '').replace(/[^\d+]/g, '');
   const socials = (s.socials || []).filter((x) => x.label && /^https?:\/\//.test(x.url || ''));
   const canForm = s.formEndpoint || s.email;
+  const bookingTypes = (content?.sections || [])
+    .filter((section) => section.type === 'services' && section.visible !== false)
+    .flatMap((section) => section.items || []).map((item) => item.title).filter(Boolean);
   return `<div class="contact">
     <div>
       ${head({ ...s, intro: '' }, n)}
@@ -306,8 +309,7 @@ function contact(s, n) {
       <div class="row">
         <label>Type of booking
           <select name="type">
-            <option>Live show</option><option>Wedding or private event</option><option>Composing or scoring</option>
-            <option>Session work</option><option>A custom song</option><option>Something else</option>
+            ${bookingTypes.map((title) => `<option>${esc(title)}</option>`).join('')}
           </select>
         </label>
         <label>Date (if you know it)<input name="date" type="date"></label>
