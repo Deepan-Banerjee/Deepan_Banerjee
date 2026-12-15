@@ -220,7 +220,7 @@
     {
       "id": "praise",
       "type": "quotes",
-      "visible": true,
+      "visible": false,
       "nav": "Praise",
       "eyebrow": "Word of mouth",
       "title": "What people say",
@@ -276,5 +276,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxorl265-0v8w"
+  "publishId": "mxov8ux0-t2np"
 }
