@@ -202,7 +202,6 @@ function spotify(s) {
   return `<div class="spotify-grid">${items.map((ref, i) => {
     const h = spotifyHeight(ref);
     return `<div class="spotify ${h > 152 ? 'wide' : ''} reveal" style="--i:${i % 2}">
-      <span class="tag">SIDE A · ${pad(i + 1)}</span>
       <iframe src="${esc(spotifyEmbedUrl(ref))}" height="${h}" loading="lazy" title="Spotify player ${i + 1}"
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
     </div>`;
