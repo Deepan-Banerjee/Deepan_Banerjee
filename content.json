@@ -186,23 +186,10 @@
       "nav": "Story",
       "eyebrow": "The story so far",
       "title": "Who is behind the songs",
-      "body": "Placeholder biography. Write where Deepan started, what shaped the sound and what a show feels like from the front row.\n\nKeep it short. Two or three paragraphs read better than a wall of text. Edit this in the admin page.",
+      "body": "Deepan Banerjee is a singer-songwriter trained in Western contemporary music. My original music explores electronic pop and rock, with influences from literature, poetry, films and anime. I write about identity, everyday life, and questions I’m still figuring out myself.\n\nAlongside my own releases, my work includes session vocals, songwriting, mixing and mastering. I’ve worked with a range of artists and teams, contributing to their projects and performing across different styles, including orchestral covers and anime music.. I enjoy working with new ideas and experimentation with how the words, melody and sound can come together to tell the story.",
       "image": "assets/placeholders/hide-the-pain-harold.webp",
       "imageAlt": "Placeholder meme: Hide the Pain Harold. Replace with a photo of Deepan.",
-      "stats": [
-        {
-          "value": "00+",
-          "label": "Live shows (placeholder)"
-        },
-        {
-          "value": "00",
-          "label": "Original songs (placeholder)"
-        },
-        {
-          "value": "00",
-          "label": "Cities played (placeholder)"
-        }
-      ]
+      "stats": []
     },
     {
       "id": "hire",
@@ -289,5 +276,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxoq162q-i8p5"
+  "publishId": "mxorl265-0v8w"
 }
