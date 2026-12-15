@@ -301,7 +301,7 @@ function contact(s, n) {
       ${s.image ? `<figure class="contact-img reveal"><img src="${esc(asset(s.image))}" alt="${esc(s.imageAlt || '')}" loading="lazy" style="object-position:${focusPos(s.imageFocus)}"></figure>` : ''}
     </div>
     ${canForm ? `<form class="form reveal" id="book-form" novalidate>
-      <h3>Tell me your story</h3>
+      <h3>What can I help you with?</h3>
       <div class="row">
         <label>Your name<input type="text" name="name" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
@@ -314,7 +314,7 @@ function contact(s, n) {
         </label>
         <label>Date (if you know it)<input name="date" type="date"></label>
       </div>
-      <label>The story<textarea name="message" required placeholder="Venue, city, budget, and the story behind it."></textarea></label>
+      <label>Tell me about your project<textarea name="message" required placeholder="Venue, city, budget, and the story behind it."></textarea></label>
       <input type="text" class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send it</button>
       <p class="note" role="status"></p>
