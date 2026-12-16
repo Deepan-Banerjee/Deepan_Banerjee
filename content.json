@@ -5,7 +5,7 @@
     "tagline": "Every song has a story",
     "taglineKicker": "Give yours a voice",
     "intro": "Hey there! My name’s Deepan Banerjee—a singer-songwriter and session vocalist trained in Western music. I sing across genres and offer mixing and mastering services as well. Let’s make some music together!",
-    "heroImage": "assets/uploads/06b181d7-0d48-458c-b490-4acb85c7f167-mxn2vttr.webp",
+    "heroImage": "assets/uploads/deepan-studio-homepage-mxqf8wyl.webp",
     "heroImageAlt": "Placeholdedfghjuygfvbhgbnjuygvbhytgbn",
     "ctaPrimary": "♫ Hear the catalogue ♫",
     "ctaSecondary": "Book A Session!!!",
@@ -15,7 +15,7 @@
       "कहानी",
       "ENCORE"
     ],
-    "heroFocus": "32% 32%"
+    "heroFocus": "44% 93%"
   },
   "sections": [
     {
@@ -187,9 +187,10 @@
       "eyebrow": "The story so far",
       "title": "Who is behind the songs",
       "body": "Deepan Banerjee is a singer-songwriter trained in Western contemporary music. My original music explores electronic pop and rock, with influences from literature, poetry, films and anime. I write about identity, everyday life, and questions I’m still figuring out myself.\n\nAlongside my own releases, my work includes session vocals, songwriting, mixing and mastering. I’ve worked with a range of artists and teams, contributing to their projects and performing across different styles, including orchestral covers and anime music.. I enjoy working with new ideas and experimentation with how the words, melody and sound can come together to tell the story.",
-      "image": "assets/placeholders/hide-the-pain-harold.webp",
+      "image": "assets/uploads/elegant-charcoal-linen-bedsheet-mxqebtea.webp",
       "imageAlt": "Placeholder meme: Hide the Pain Harold. Replace with a photo of Deepan.",
-      "stats": []
+      "stats": [],
+      "imageFocus": "31% 55%"
     },
     {
       "id": "hire",
@@ -276,5 +277,5 @@
     "locale": "en_IN",
     "noindex": true
   },
-  "publishId": "mxp3jmy2-o8r6"
+  "publishId": "mxqf9pxr-kv56"
 }
