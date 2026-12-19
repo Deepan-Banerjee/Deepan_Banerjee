@@ -248,7 +248,7 @@
       "imageAlt": "Two people clasp hands in the Epic Handshake meme.",
       "email": "Deepan.animations@gmail.com",
       "phone": "",
-      "whatsapp": "9820993314",
+      "whatsapp": "+919820993314",
       "formEndpoint": "",
       "socials": [
         {
@@ -268,14 +268,14 @@
     }
   ],
   "seo": {
-    "title": "Deepan | Musician, composer and performer",
-    "description": "Every song has a story. Give your song yours. Watch, listen and book Deepan for live shows, composing and session work.",
+    "title": "Deepan Banerjee | Singer-Songwriter & Session Vocalist",
+    "description": "Listen to Deepan Banerjee’s originals and covers, or book English and Hindi session vocals, mixing and mastering, or songwriting for your next track.",
     "keywords": "Deepan, musician, composer, live music, singer, book a musician",
     "siteUrl": "https://deepan-banerjee.github.io/Deepan_Banerjee/",
     "ogImage": "assets/uploads/elegant-charcoal-linen-bedsheet-mxqfxmcx.webp",
     "twitter": "",
     "locale": "en_IN",
-    "noindex": true
+    "noindex": false
   },
-  "publishId": "mxqfybkh-td0e"
+  "publishId": "mxudlgzv-p3zd"
 }
