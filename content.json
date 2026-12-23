@@ -215,6 +215,11 @@
           "icon": "keys",
           "title": "Songwriting",
           "text": "A little stuck on the words or melody? I can help with lyrics, vocal melodies, or developing an idea into a song. Bring what you have—we can take it from there."
+        },
+        {
+          "icon": "mic",
+          "title": "Home Studio Rental (Mumbai)",
+          "text": "Need a space to record in Mumbai? Enquire about booking my home studio. Share your preferred date, how much time you need, and what you’d like to record."
         }
       ]
     },
