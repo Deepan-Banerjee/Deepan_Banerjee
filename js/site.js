@@ -306,15 +306,15 @@ function contact(s, n) {
         <label>Your name<input type="text" name="name" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
       </div>
-      <div class="row">
-        <label>Type of booking
-          <select name="type">
-            ${bookingTypes.map((title) => `<option>${esc(title)}</option>`).join('')}
-          </select>
-        </label>
-        <label>Date (if you know it)<input name="date" type="date"></label>
-      </div>
-      <label>Tell me about your project<textarea name="message" required placeholder="Venue, city, budget, and the story behind it."></textarea></label>
+      <label>Type of booking
+        <select name="type">
+          ${bookingTypes.map((title) => `<option>${esc(title)}</option>`).join('')}
+        </select>
+      </label>
+      <label>Tell me about your project
+        <textarea name="message" required aria-describedby="booking-timing" placeholder="What are you working on, and what would you like to book?"></textarea>
+      </label>
+      <small id="booking-timing">If you’re working toward a deadline, mention it here. For studio rentals, include your preferred date and how long you’ll need. I’ll confirm availability and timing before we book.</small>
       <input type="text" class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send it</button>
       <p class="note" role="status"></p>
@@ -578,7 +578,7 @@ async function onSubmit(e) {
   }
   const c = (content.sections || []).find((s) => s.type === 'contact') || {};
   const subject = `${data.type} enquiry from ${data.name}`;
-  const body = `Name: ${data.name}\nEmail: ${data.email}\nType: ${data.type}\nDate: ${data.date || 'not set'}\n\n${data.message}`;
+  const body = `Name: ${data.name}\nEmail: ${data.email}\nType: ${data.type}\n\n${data.message}`;
   if (/^https:\/\//.test(c.formEndpoint || '')) {
     note.textContent = 'Sending...';
     try {
